@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/Nik-sv/Leetcode/tree/master/0075-sort-colors) |
 | [1051-height-checker](https://github.com/Nik-sv/Leetcode/tree/master/1051-height-checker) |
 | [1122-relative-sort-array](https://github.com/Nik-sv/Leetcode/tree/master/1122-relative-sort-array) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Nik-sv/Leetcode/tree/master/2097-valid-arrangement-of-pairs) |
@@ -61,10 +62,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/Nik-sv/Leetcode/tree/master/0075-sort-colors) |
 | [3983-subsequence-after-one-replacement](https://github.com/Nik-sv/Leetcode/tree/master/3983-subsequence-after-one-replacement) |
 ## Sorting
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/Nik-sv/Leetcode/tree/master/0075-sort-colors) |
 | [1051-height-checker](https://github.com/Nik-sv/Leetcode/tree/master/1051-height-checker) |
 | [1122-relative-sort-array](https://github.com/Nik-sv/Leetcode/tree/master/1122-relative-sort-array) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Nik-sv/Leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -76,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bubble Sort
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/Nik-sv/Leetcode/tree/master/0075-sort-colors) |
 | [1051-height-checker](https://github.com/Nik-sv/Leetcode/tree/master/1051-height-checker) |
 | [1122-relative-sort-array](https://github.com/Nik-sv/Leetcode/tree/master/1122-relative-sort-array) |
 ## Math
@@ -85,5 +89,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Quicksort
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/Nik-sv/Leetcode/tree/master/0075-sort-colors) |
 | [1122-relative-sort-array](https://github.com/Nik-sv/Leetcode/tree/master/1122-relative-sort-array) |
 <!---LeetCode Topics End-->
