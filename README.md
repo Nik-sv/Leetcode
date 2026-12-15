@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/Nik-sv/Leetcode/tree/master/0075-sort-colors) |
 | [1051-height-checker](https://github.com/Nik-sv/Leetcode/tree/master/1051-height-checker) |
 | [1122-relative-sort-array](https://github.com/Nik-sv/Leetcode/tree/master/1122-relative-sort-array) |
+| [1992-find-all-groups-of-farmland](https://github.com/Nik-sv/Leetcode/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Nik-sv/Leetcode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Nik-sv/Leetcode/tree/master/2097-valid-arrangement-of-pairs) |
 | [2256-minimum-average-difference](https://github.com/Nik-sv/Leetcode/tree/master/2256-minimum-average-difference) |
@@ -15,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/Nik-sv/Leetcode/tree/master/1992-find-all-groups-of-farmland) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Nik-sv/Leetcode/tree/master/2097-valid-arrangement-of-pairs) |
 ## Graph Theory
 |  |
@@ -96,5 +98,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/Nik-sv/Leetcode/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Nik-sv/Leetcode/tree/master/2088-count-fertile-pyramids-in-a-land) |
+## Breadth-First Search
+|  |
+| ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/Nik-sv/Leetcode/tree/master/1992-find-all-groups-of-farmland) |
 <!---LeetCode Topics End-->
