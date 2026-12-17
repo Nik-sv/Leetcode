@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/Nik-sv/Leetcode/tree/master/0001-two-sum) |
 | [0075-sort-colors](https://github.com/Nik-sv/Leetcode/tree/master/0075-sort-colors) |
 | [1051-height-checker](https://github.com/Nik-sv/Leetcode/tree/master/1051-height-checker) |
 | [1122-relative-sort-array](https://github.com/Nik-sv/Leetcode/tree/master/1122-relative-sort-array) |
@@ -60,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/Nik-sv/Leetcode/tree/master/0001-two-sum) |
 | [1122-relative-sort-array](https://github.com/Nik-sv/Leetcode/tree/master/1122-relative-sort-array) |
 | [2295-replace-elements-in-an-array](https://github.com/Nik-sv/Leetcode/tree/master/2295-replace-elements-in-an-array) |
 ## Simulation
