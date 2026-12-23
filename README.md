@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1051-height-checker](https://github.com/Nik-sv/Leetcode/tree/master/1051-height-checker) |
 | [1122-relative-sort-array](https://github.com/Nik-sv/Leetcode/tree/master/1122-relative-sort-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/Nik-sv/Leetcode/tree/master/1992-find-all-groups-of-farmland) |
+| [2073-time-needed-to-buy-tickets](https://github.com/Nik-sv/Leetcode/tree/master/2073-time-needed-to-buy-tickets) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Nik-sv/Leetcode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Nik-sv/Leetcode/tree/master/2097-valid-arrangement-of-pairs) |
 | [2256-minimum-average-difference](https://github.com/Nik-sv/Leetcode/tree/master/2256-minimum-average-difference) |
@@ -74,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/Nik-sv/Leetcode/tree/master/0054-spiral-matrix) |
+| [2073-time-needed-to-buy-tickets](https://github.com/Nik-sv/Leetcode/tree/master/2073-time-needed-to-buy-tickets) |
 | [2295-replace-elements-in-an-array](https://github.com/Nik-sv/Leetcode/tree/master/2295-replace-elements-in-an-array) |
 ## Two Pointers
 |  |
@@ -133,4 +135,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0206-reverse-linked-list](https://github.com/Nik-sv/Leetcode/tree/master/0206-reverse-linked-list) |
+## Queue
+|  |
+| ------- |
+| [2073-time-needed-to-buy-tickets](https://github.com/Nik-sv/Leetcode/tree/master/2073-time-needed-to-buy-tickets) |
 <!---LeetCode Topics End-->
