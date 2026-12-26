@@ -1,34 +1,22 @@
 class MyCircularDeque {
 
-    class Node {
-        int val;
-        Node prev, next;
-
-        Node(int val) {
-            this.val = val;
-        }
-    }
-
-    Node front, rear;
-    int size, capacity;
+    int[] arr;
+    int front;
+    int size;
+    int capacity;
 
     public MyCircularDeque(int k) {
+        arr = new int[k];
         capacity = k;
+        front = 0;
         size = 0;
     }
 
     public boolean insertFront(int value) {
         if (isFull()) return false;
 
-        Node node = new Node(value);
-
-        if (isEmpty()) {
-            front = rear = node;
-        } else {
-            node.next = front;
-            front.prev = node;
-            front = node;
-        }
+        front = (front - 1 + capacity) % capacity;
+        arr[front] = value;
 
         size++;
         return true;
@@ -37,15 +25,8 @@ class MyCircularDeque {
     public boolean insertLast(int value) {
         if (isFull()) return false;
 
-        Node node = new Node(value);
-
-        if (isEmpty()) {
-            front = rear = node;
-        } else {
-            rear.next = node;
-            node.prev = rear;
-            rear = node;
-        }
+        int rear = (front + size) % capacity;
+        arr[rear] = value;
 
         size++;
         return true;
@@ -54,39 +35,30 @@ class MyCircularDeque {
     public boolean deleteFront() {
         if (isEmpty()) return false;
 
-        front = front.next;
+        front = (front + 1) % capacity;
+
         size--;
-
-        if (front == null) {
-            rear = null;
-        } else {
-            front.prev = null;
-        }
-
         return true;
     }
 
     public boolean deleteLast() {
         if (isEmpty()) return false;
 
-        rear = rear.prev;
         size--;
-
-        if (rear == null) {
-            front = null;
-        } else {
-            rear.next = null;
-        }
-
         return true;
     }
 
     public int getFront() {
-        return isEmpty() ? -1 : front.val;
+        if (isEmpty()) return -1;
+
+        return arr[front];
     }
 
     public int getRear() {
-        return isEmpty() ? -1 : rear.val;
+        if (isEmpty()) return -1;
+
+        int rear = (front + size - 1) % capacity;
+        return arr[rear];
     }
 
     public boolean isEmpty() {
