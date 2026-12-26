@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0054-spiral-matrix](https://github.com/Nik-sv/Leetcode/tree/master/0054-spiral-matrix) |
 | [0075-sort-colors](https://github.com/Nik-sv/Leetcode/tree/master/0075-sort-colors) |
 | [0140-word-break-ii](https://github.com/Nik-sv/Leetcode/tree/master/0140-word-break-ii) |
+| [0641-design-circular-deque](https://github.com/Nik-sv/Leetcode/tree/master/0641-design-circular-deque) |
 | [1051-height-checker](https://github.com/Nik-sv/Leetcode/tree/master/1051-height-checker) |
 | [1122-relative-sort-array](https://github.com/Nik-sv/Leetcode/tree/master/1122-relative-sort-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/Nik-sv/Leetcode/tree/master/1992-find-all-groups-of-farmland) |
@@ -138,6 +139,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0206-reverse-linked-list](https://github.com/Nik-sv/Leetcode/tree/master/0206-reverse-linked-list) |
+| [0641-design-circular-deque](https://github.com/Nik-sv/Leetcode/tree/master/0641-design-circular-deque) |
 | [0876-middle-of-the-linked-list](https://github.com/Nik-sv/Leetcode/tree/master/0876-middle-of-the-linked-list) |
 ## Recursion
 |  |
@@ -146,6 +148,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Queue
 |  |
 | ------- |
+| [0641-design-circular-deque](https://github.com/Nik-sv/Leetcode/tree/master/0641-design-circular-deque) |
 | [2073-time-needed-to-buy-tickets](https://github.com/Nik-sv/Leetcode/tree/master/2073-time-needed-to-buy-tickets) |
 ## Brainteaser
 |  |
@@ -163,4 +166,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0140-word-break-ii](https://github.com/Nik-sv/Leetcode/tree/master/0140-word-break-ii) |
+## Design
+|  |
+| ------- |
+| [0641-design-circular-deque](https://github.com/Nik-sv/Leetcode/tree/master/0641-design-circular-deque) |
 <!---LeetCode Topics End-->
