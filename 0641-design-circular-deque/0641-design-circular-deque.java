@@ -1,60 +1,99 @@
-import java.util.*;
-
 class MyCircularDeque {
 
-    ArrayList<Integer> list;
-    int capacity;
+    class Node {
+        int val;
+        Node prev, next;
+
+        Node(int val) {
+            this.val = val;
+        }
+    }
+
+    Node front, rear;
+    int size, capacity;
 
     public MyCircularDeque(int k) {
-        list = new ArrayList<>();
         capacity = k;
+        size = 0;
     }
 
     public boolean insertFront(int value) {
         if (isFull()) return false;
 
-        list.add(0, value);
+        Node node = new Node(value);
+
+        if (isEmpty()) {
+            front = rear = node;
+        } else {
+            node.next = front;
+            front.prev = node;
+            front = node;
+        }
+
+        size++;
         return true;
     }
 
     public boolean insertLast(int value) {
         if (isFull()) return false;
 
-        list.add(value);
+        Node node = new Node(value);
+
+        if (isEmpty()) {
+            front = rear = node;
+        } else {
+            rear.next = node;
+            node.prev = rear;
+            rear = node;
+        }
+
+        size++;
         return true;
     }
 
     public boolean deleteFront() {
         if (isEmpty()) return false;
 
-        list.remove(0);
+        front = front.next;
+        size--;
+
+        if (front == null) {
+            rear = null;
+        } else {
+            front.prev = null;
+        }
+
         return true;
     }
 
     public boolean deleteLast() {
         if (isEmpty()) return false;
 
-        list.remove(list.size() - 1);
+        rear = rear.prev;
+        size--;
+
+        if (rear == null) {
+            front = null;
+        } else {
+            rear.next = null;
+        }
+
         return true;
     }
 
     public int getFront() {
-        if (isEmpty()) return -1;
-
-        return list.get(0);
+        return isEmpty() ? -1 : front.val;
     }
 
     public int getRear() {
-        if (isEmpty()) return -1;
-
-        return list.get(list.size() - 1);
+        return isEmpty() ? -1 : rear.val;
     }
 
     public boolean isEmpty() {
-        return list.isEmpty();
+        return size == 0;
     }
 
     public boolean isFull() {
-        return list.size() == capacity;
+        return size == capacity;
     }
 }
