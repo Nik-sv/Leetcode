@@ -2,9 +2,10 @@ class Solution {
     public int minLights(int[] lights) {
 
         int n = lights.length;
+
         int[] diff = new int[n + 1];
 
-        // Step 1: Record existing bulb ranges
+        // Step 1: Mark existing bulb coverage
         for (int i = 0; i < n; i++) {
 
             if (lights[i] > 0) {
@@ -17,33 +18,29 @@ class Solution {
             }
         }
 
-        // Step 2: Calculate prefix sum
         int sum = 0;
-        boolean[] visible = new boolean[n];
+        int ans = 0;
 
+        // Step 2: Process every position
         for (int i = 0; i < n; i++) {
 
             sum += diff[i];
 
-            visible[i] = sum > 0;
-        }
-
-        // Step 3: Greedily install bulbs
-        int ans = 0;
-
-        for (int i = 0; i < n; i++) {
-
-            if (!visible[i]) {
+            // Position is not illuminated
+            if (sum == 0) {
 
                 ans++;
 
+                // Install bulb as far right as possible
                 int pos = Math.min(n - 1, i + 1);
 
-                for (int j = Math.max(0, pos - 1);
-                     j <= Math.min(n - 1, pos + 1); j++) {
+                int right = Math.min(n - 1, pos + 1);
 
-                    visible[j] = true;
-                }
+                // New bulb starts covering current position
+                sum++;
+
+                // Stop its illumination after right
+                diff[right + 1]--;
             }
         }
 
