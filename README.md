@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/Nik-sv/Leetcode/tree/master/0001-two-sum) |
 | [0054-spiral-matrix](https://github.com/Nik-sv/Leetcode/tree/master/0054-spiral-matrix) |
 | [0075-sort-colors](https://github.com/Nik-sv/Leetcode/tree/master/0075-sort-colors) |
+| [0078-subsets](https://github.com/Nik-sv/Leetcode/tree/master/0078-subsets) |
 | [0140-word-break-ii](https://github.com/Nik-sv/Leetcode/tree/master/0140-word-break-ii) |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/Nik-sv/Leetcode/tree/master/0329-longest-increasing-path-in-a-matrix) |
 | [0641-design-circular-deque](https://github.com/Nik-sv/Leetcode/tree/master/0641-design-circular-deque) |
@@ -168,6 +169,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Backtracking
 |  |
 | ------- |
+| [0078-subsets](https://github.com/Nik-sv/Leetcode/tree/master/0078-subsets) |
 | [0140-word-break-ii](https://github.com/Nik-sv/Leetcode/tree/master/0140-word-break-ii) |
 ## Trie
 |  |
@@ -194,6 +196,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/Nik-sv/Leetcode/tree/master/0078-subsets) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Nik-sv/Leetcode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Bitmask
 |  |
