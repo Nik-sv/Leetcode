@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Nik-sv/Leetcode/tree/master/0001-two-sum) |
+| [0046-permutations](https://github.com/Nik-sv/Leetcode/tree/master/0046-permutations) |
 | [0054-spiral-matrix](https://github.com/Nik-sv/Leetcode/tree/master/0054-spiral-matrix) |
 | [0075-sort-colors](https://github.com/Nik-sv/Leetcode/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/Nik-sv/Leetcode/tree/master/0078-subsets) |
@@ -175,6 +176,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Backtracking
 |  |
 | ------- |
+| [0046-permutations](https://github.com/Nik-sv/Leetcode/tree/master/0046-permutations) |
 | [0078-subsets](https://github.com/Nik-sv/Leetcode/tree/master/0078-subsets) |
 | [0140-word-break-ii](https://github.com/Nik-sv/Leetcode/tree/master/0140-word-break-ii) |
 ## Trie
