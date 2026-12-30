@@ -1,22 +1,26 @@
 class Solution {
     public String kthDistinct(String[] arr, int k) {
 
-        for (int i = 0; i < arr.length; i++) {
+        Set<String> seen = new HashSet<>();
+        Set<String> duplicate = new HashSet<>();
 
-            int count = 0;
+        // Step 1: Identify duplicates
+        for (String s : arr) {
 
-            for (int j = 0; j < arr.length; j++) {
-
-                if (arr[i].equals(arr[j])) {
-                    count++;
-                }
+            if (!seen.add(s)) {
+                duplicate.add(s);
             }
+        }
 
-            if (count == 1) {
+        // Step 2: Find kth distinct
+        for (String s : arr) {
+
+            if (!duplicate.contains(s)) {
+
                 k--;
 
                 if (k == 0) {
-                    return arr[i];
+                    return s;
                 }
             }
         }
