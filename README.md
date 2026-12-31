@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0641-design-circular-deque](https://github.com/Nik-sv/Leetcode/tree/master/0641-design-circular-deque) |
 | [1051-height-checker](https://github.com/Nik-sv/Leetcode/tree/master/1051-height-checker) |
 | [1122-relative-sort-array](https://github.com/Nik-sv/Leetcode/tree/master/1122-relative-sort-array) |
+| [1219-path-with-maximum-gold](https://github.com/Nik-sv/Leetcode/tree/master/1219-path-with-maximum-gold) |
 | [1992-find-all-groups-of-farmland](https://github.com/Nik-sv/Leetcode/tree/master/1992-find-all-groups-of-farmland) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Nik-sv/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2073-time-needed-to-buy-tickets](https://github.com/Nik-sv/Leetcode/tree/master/2073-time-needed-to-buy-tickets) |
@@ -149,6 +150,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0054-spiral-matrix](https://github.com/Nik-sv/Leetcode/tree/master/0054-spiral-matrix) |
 | [0079-word-search](https://github.com/Nik-sv/Leetcode/tree/master/0079-word-search) |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/Nik-sv/Leetcode/tree/master/0329-longest-increasing-path-in-a-matrix) |
+| [1219-path-with-maximum-gold](https://github.com/Nik-sv/Leetcode/tree/master/1219-path-with-maximum-gold) |
 | [1992-find-all-groups-of-farmland](https://github.com/Nik-sv/Leetcode/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Nik-sv/Leetcode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## Breadth-First Search
@@ -187,6 +189,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0078-subsets](https://github.com/Nik-sv/Leetcode/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/Nik-sv/Leetcode/tree/master/0079-word-search) |
 | [0140-word-break-ii](https://github.com/Nik-sv/Leetcode/tree/master/0140-word-break-ii) |
+| [1219-path-with-maximum-gold](https://github.com/Nik-sv/Leetcode/tree/master/1219-path-with-maximum-gold) |
 ## Trie
 |  |
 | ------- |
