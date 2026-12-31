@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/Nik-sv/Leetcode/tree/master/0329-longest-increasing-path-in-a-matrix) |
+| [1791-find-center-of-star-graph](https://github.com/Nik-sv/Leetcode/tree/master/1791-find-center-of-star-graph) |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/Nik-sv/Leetcode/tree/master/1976-number-of-ways-to-arrive-at-destination) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Nik-sv/Leetcode/tree/master/2097-valid-arrangement-of-pairs) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Nik-sv/Leetcode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
