@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0054-spiral-matrix](https://github.com/Nik-sv/Leetcode/tree/master/0054-spiral-matrix) |
 | [0075-sort-colors](https://github.com/Nik-sv/Leetcode/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/Nik-sv/Leetcode/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/Nik-sv/Leetcode/tree/master/0079-word-search) |
 | [0140-word-break-ii](https://github.com/Nik-sv/Leetcode/tree/master/0140-word-break-ii) |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/Nik-sv/Leetcode/tree/master/0329-longest-increasing-path-in-a-matrix) |
 | [0641-design-circular-deque](https://github.com/Nik-sv/Leetcode/tree/master/0641-design-circular-deque) |
@@ -30,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0079-word-search](https://github.com/Nik-sv/Leetcode/tree/master/0079-word-search) |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/Nik-sv/Leetcode/tree/master/0329-longest-increasing-path-in-a-matrix) |
 | [1992-find-all-groups-of-farmland](https://github.com/Nik-sv/Leetcode/tree/master/1992-find-all-groups-of-farmland) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Nik-sv/Leetcode/tree/master/2097-valid-arrangement-of-pairs) |
@@ -56,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0079-word-search](https://github.com/Nik-sv/Leetcode/tree/master/0079-word-search) |
 | [0140-word-break-ii](https://github.com/Nik-sv/Leetcode/tree/master/0140-word-break-ii) |
 | [1844-replace-all-digits-with-characters](https://github.com/Nik-sv/Leetcode/tree/master/1844-replace-all-digits-with-characters) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Nik-sv/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
@@ -144,6 +147,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/Nik-sv/Leetcode/tree/master/0054-spiral-matrix) |
+| [0079-word-search](https://github.com/Nik-sv/Leetcode/tree/master/0079-word-search) |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/Nik-sv/Leetcode/tree/master/0329-longest-increasing-path-in-a-matrix) |
 | [1992-find-all-groups-of-farmland](https://github.com/Nik-sv/Leetcode/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Nik-sv/Leetcode/tree/master/2088-count-fertile-pyramids-in-a-land) |
@@ -181,6 +185,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0046-permutations](https://github.com/Nik-sv/Leetcode/tree/master/0046-permutations) |
 | [0051-n-queens](https://github.com/Nik-sv/Leetcode/tree/master/0051-n-queens) |
 | [0078-subsets](https://github.com/Nik-sv/Leetcode/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/Nik-sv/Leetcode/tree/master/0079-word-search) |
 | [0140-word-break-ii](https://github.com/Nik-sv/Leetcode/tree/master/0140-word-break-ii) |
 ## Trie
 |  |
